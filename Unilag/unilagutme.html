@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNILAG Eligibility Checker - UTME Scores</title>
+  <link rel="stylesheet" href="unilagutme.css">
+  <script src="unilagutme.js"></script>
+</head>
+<body>
+  <!-- Progress Indicator -->
+  <div class="progress-container">
+    <div class="progress-text">Step 3 of 4: UTME Scores</div>
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+  </div>
+
+  <div class="welcome">
+    <div class="first">
+      ✨ Step 3: Your UTME Performance – The Final Piece
+    </div>
+    <hr>
+    <p>
+      Welcome to the final stage of your UNILAG eligibility assessment! Your UTME (Unified Tertiary Matriculation Examination) results are the decisive factor in determining your admission status. Here, you'll input your four UTME subjects and their scores to complete your profile. English Language is mandatory—it forms the foundation of your academic journey at UNILAG. After this step, we'll generate your comprehensive eligibility analysis.
+    </p>
+    <hr>
+
+    <div class="note"> 
+      <strong>📌 Note:</strong> <i style="color: rgb(177, 53, 53);"> English Language </i> is a compulsory subject. Your score must be between 0-100.
+    </div>
+   
+    <div class="utme-container">
+      <h3>📊 Enter Your UTME Subjects and Scores (%)</h3>
+      
+      <div class="utme-grid">
+        <div class="grid-item">
+            <select class="subject-input locked" disabled>
+                <option value="English Language">✓ English Language (Mandatory)</option>
+            </select>
+        </div>
+        <div class="grid-item">
+            <input type="number" class="score-input" min="0" max="100" placeholder="Score %" required id="one">
+        </div>
+
+        <div class="grid-item">
+            <select class="subject-input" required>
+                <option value="">Select Subject 2</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Physics">Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Biology">Biology</option>
+                <option value="Literature in English">Literature in English</option>
+                <option value="Economics">Economics</option>
+                <option value="Geography">Geography</option>
+                <option value="History">History</option>
+                <option value="Government">Government</option>
+                <option value="Civic Education">Civic Education</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Agricultural Science">Agricultural Science</option>
+                <option value="Fine Art">Fine Art</option>
+                <option value="Music">Music</option>
+            </select>
+        </div>
+        <div class="grid-item">
+            <input type="number" class="score-input" min="0" max="100" placeholder="Score %" required id="two">
+        </div>
+
+        <div class="grid-item">
+            <select class="subject-input" required>
+                <option value="">Select Subject 3</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Physics">Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Biology">Biology</option>
+                <option value="Literature in English">Literature in English</option>
+                <option value="Economics">Economics</option>
+                <option value="Geography">Geography</option>
+                <option value="History">History</option>
+                <option value="Government">Government</option>
+                <option value="Civic Education">Civic Education</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Agricultural Science">Agricultural Science</option>
+                <option value="Fine Art">Fine Art</option>
+                <option value="Music">Music</option>
+            </select>
+        </div>
+        <div class="grid-item">
+            <input type="number" class="score-input" min="0" max="100" placeholder="Score %" required id="three">
+        </div>
+
+        <div class="grid-item">
+            <select class="subject-input" required>
+                <option value="">Select Subject 4</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Physics">Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Biology">Biology</option>
+                <option value="Literature in English">Literature in English</option>
+                <option value="Economics">Economics</option>
+                <option value="Geography">Geography</option>
+                <option value="History">History</option>
+                <option value="Government">Government</option>
+                <option value="Civic Education">Civic Education</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Agricultural Science">Agricultural Science</option>
+                <option value="Fine Art">Fine Art</option>
+                <option value="Music">Music</option>
+            </select>
+           
+        </div>
+        <div class="grid-item">
+            <input type="number" class="score-input" min="0" max="100" placeholder="Score %" required id="four">
+        </div>
+        <button class="proceed-btn" onclick="showsum()">Sum up scores</button>
+        <br>
+         <div class="total"><p> <b>Total UTME Score:&nbsp;</b><span id="total" class="total1"></span></p></div>
+         
+      </div>
+      
+      <div class="success-message" id="successMessage"></div>
+      <button type="button" onclick="saveUTMEData()" class="proceed-btn standard-btn">✅ Save & Complete</button>
+      <button class="backbtn standard-btn" onclick="back()">← Back to O'Level</button>
+    </div>
+  </div>
+</body>
+</html>

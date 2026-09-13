@@ -1,0 +1,389 @@
+:root {
+  --bg: linear-gradient(135deg, rgb(241, 241, 202), rgb(204, 204, 160));
+  --surface: #f9f9fb;
+  --border: #948463;
+  --text: #333;
+  --muted: rgb(126, 126, 102);
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI';
+  color: var(--text);
+  background: var(--bg);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.progress-container {
+  position: sticky;
+  width: 100dvw;
+  top: 0;
+  left: 0;
+  padding: 15px 20px;
+  background: #f9f9fbe0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.progress-text {
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.progress-bar {
+  width: min(300px, 80%);
+  height: 8px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #e2e2e9;
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--bg);
+  animation: progressFill 1s ease forwards;
+}
+
+@keyframes progressFill {
+  to {
+    width: 95%;
+  }
+}
+
+.first {
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 28px;
+  color: var(--muted);
+  animation: fadeIn 0.6s ease;
+}
+
+
+.fact,
+.section-card {
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  line-height: 1.6;
+}
+
+.welcome {
+  margin: 20px;
+  padding: 20px;
+  padding-bottom: 40px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  line-height: 1.6;
+  display: inline-block;
+  border-radius: 30px 10px 0px 0px;
+  animation: slideInUp 0.6s ease;
+  flex: 1;
+}
+
+.para {
+  padding: 5px;
+}
+
+.dropdowns {
+  margin: 5px;
+  padding: 10px;
+  animation: fadeIn 0.7s ease 0.2s backwards;
+}
+
+.dropdown-groupa,
+.dropdown-groupb,
+.dropdown-groupc,
+.dropdown-groupd {
+  margin-top: 10px;
+}
+
+.dropdown-groupa label,
+.dropdown-groupb label,
+.dropdown-groupc label,
+.dropdown-groupd label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+#university,
+#polytechnic,
+#college-edu,
+#iei {
+  width: 100%;
+  max-width: 350px;
+  margin: 5px;
+  padding: 10px 12px;
+  border: 2px solid var(--border);
+  border-radius: 5px;
+  background: #f9f9f9;
+  color: var(--muted);
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#university:hover,
+#polytechnic:hover,
+#college-edu:hover,
+#iei:hover,
+#university:focus,
+#polytechnic:focus,
+#college-edu:focus,
+#iei:focus {
+  border-color: #504f42;
+  box-shadow: 0 0 8px rgba(194, 59, 59, 0.2);
+  outline: none;
+}
+
+.dropandfact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.fact {
+  flex: 1;
+  max-width: 40%;
+  margin: 25px 0 25px 0;
+  animation: slideInUp 0.6s ease 0.3s backwards;
+}
+
+.did {
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.section-card {
+  margin: 18px 20px;
+  border: 1px solid rgba(194, 59, 59, 0.12);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  animation: slideInUp 0.6s ease;
+}
+
+.section-card h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.section-card p {
+  color: #444;
+  line-height: 1.6;
+}
+
+.standard-btn {
+  padding: 12px 24px;
+  border: 2px solid #e2e2e9;
+  border-radius: 5px;
+  background: rgb(88, 88, 73);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.standard-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(194, 59, 59, 0.3);
+}
+
+.standard-btn:active {
+  transform: scale(0.98);
+}
+
+#continuebtn {
+  margin-top: 15px;
+  animation: slideInUp 0.6s ease 0.4s backwards;
+}
+
+#terms {
+  margin: 15px;
+  color: var(--muted);
+  animation: fadeIn 0.6s ease 0.5s backwards;
+}
+
+#terms + span {
+  color: var(--muted);
+}
+
+#terms + span a {
+  color: var(--muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#terms + span a:hover {
+  text-decoration: underline;
+}
+
+footer{
+  box-sizing: border-box;
+  padding: 2rem 2rem;
+  margin-bottom: 10px;
+  margin-top: -20px;
+  width: calc(100dvw - 55px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0px 0px 30px 10px;
+  background-color:#382e29;
+  color: #F7F4EF;
+  font-size: small;
+  animation: slideInUp 0.6s ease;
+}
+footer a{
+  color: #EAE6DF;
+  transition: color 0.2s ease-in-out;
+  text-decoration: none;
+}
+footer a:hover{
+  color: #817447;
+  CURSOR: pointer;
+}
+footer i{
+  font-size: 35px;
+  color: #EAE6DF;
+  margin-right: 15px;
+  transition: color 0.2s ease-in-out;
+  text-decoration: none;
+}
+footer i:hover{
+  color: #D4AF37;
+  CURSOR: pointer;
+}
+.head, .icons, .links, .bottom{
+  display: flex;
+  padding: 5px;
+  margin: 5px;
+}
+.links{
+  gap: 10px;
+}
+.bottom img{
+ width: 200px;
+ cursor: pointer;
+}
+@media (max-width: 768px) {
+  .welcome {
+    margin: 15px;
+    padding: 15px;
+    padding-bottom: 30px;
+    font-size: 14px;
+  }
+  footer{
+    width: calc(100dvw - 45px);
+  }
+
+  .first {
+    font-size: 22px;
+  }
+
+  .dropandfact {
+    flex-direction: column;
+  }
+
+  .fact {
+    max-width: 100%;
+    margin: 15px 0;
+  }
+
+  .dropdowns {
+    margin: 0;
+    width: 100%;
+  }
+
+  #university,
+  #polytechnic,
+  #college-edu,
+  #iei {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome {
+    margin: 10px;
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .first {
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+  .progress-text {
+    font-size: 14px;
+  }
+
+  .progress-bar {
+    width: 90%;
+  }
+
+  .fact {
+    margin: 10px 5px;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .did {
+    font-size: 16px;
+  }
+
+  .standard-btn {
+    width: 100%;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  #terms {
+    margin: 10px;
+  }
+}

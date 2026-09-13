@@ -1,0 +1,137 @@
+:root {
+  --bg: #f4f6f9;
+  --surface: #fff;
+   --border: #b6dcc7
+   ;--shadow: 0 6px 18px rgba(13, 65, 43, 0.12);
+  --text: #37465c;
+  --muted: #2f4f94;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+  color: var(--text);
+  background: linear-gradient(135deg, #b2cace, rgba(0, 89, 255, 0.747));
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes progressFill {
+  from{
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.progress-container {
+  position: sticky;
+  width: 100dvw;
+  top: 0;
+  left: 0;
+  padding: 15px 20px;
+  background: #fbfeffe0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.progress-container:hover{
+  padding-bottom: 20px;
+}
+
+.progress-text {
+  text-align: center;
+  font-weight: bold ;
+  font-size: 25px;
+  font-weight: 600;
+  color: var(--muted);
+  animation: progressFill 1s ease-in-out;
+}
+.first {
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 28px;
+  color: var(--muted);
+  animation: fadeIn 0.6s ease;
+}
+.welcome {
+  margin: 20px;
+  padding: 20px;
+  background-color: #f9f9fb;
+  
+  
+  padding-bottom: 40px;
+  line-height: 1.6;
+  display: inline-block;
+  border-radius: 30px 10px 0px 0px;
+  animation: slideInUp 0.6s ease;
+  flex: 1;
+}
+.para {
+  padding: 10px;
+  margin: 5px;
+  
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.para1{
+  padding: 6px;
+}
+.info a{
+color: var(--muted);
+text-decoration: none;
+}
+.olevel{
+padding: 10px;
+  margin: 5px;
+  
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+
+}
+.olevelfirst{
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+}
+.olevelpara{
+  color: var(--text);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.35;
+  padding: 10px;
+}

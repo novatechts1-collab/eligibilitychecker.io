@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirmatory Page</title>
+  <link rel="stylesheet" href="confirmpage.css">
+  <script src="confirmpage.js"></script>
+</head>
+<body>
+  <header>
+<div class="progress-container">
+    <div class="progress-text">Step 4 of 4: Choice Confirmation</div>
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+  </div>
+  </header>
+  <main>
+<div class="welcome">
+   <div class="first">
+   🎉 <b>Step 4: Confirmation — Let's double-check your admission summary</b>
+  </div>
+   <p class="para">
+   Thanks for using the checker so far! ✨ Before we finish, here is your final snapshot of the details you entered so we can review everything together.</p>
+   <p class="para">Everything below is organized as a clean summary so your final review feels easy and complete. </p>
+   <div class="info">
+    <div class="summary-card">
+      <p class="summary-label">📊 UTME Score</p>
+      <p class="summary-value"><span id="utmescore"></span></p>
+    </div>
+
+    <div class="summary-card summary-table-card">
+      <p class="summary-label" style="text-align: center;">🧠 UTME Subjects & Grades</p>
+      <div class="utmetable"></div>
+    </div>
+
+    <div class="summary-card">
+      <p class="summary-label">🏫 Choice of Institution</p>
+      <p class="summary-value"><span id="institution"></span></p>
+    </div>
+
+    <div class="summary-card">
+      <p class="summary-label">🎓 Preferred Course</p>
+      <p class="summary-value"><span id="course"></span></p>
+    </div>
+
+    <div class="summary-card">
+      <p class="summary-label">📝 O'Level Exam Taken</p>
+      <p class="summary-value"><span id="exam"></span></p>
+    </div>
+
+    <div class="summary-card">
+      <p class="summary-label">📚 Number of O'Level Subjects</p>
+      <p class="summary-value"><span id="subjects"></span></p>
+    </div>
+
+    <div class="summary-card">
+      <p class="summary-label">🔁 Number of O'Level Sittings</p>
+      <p class="summary-value"><span id="sittings"></span></p>
+     </div>
+     
+     <div class="summary-card summary-table-card">
+      <p class="summary-label" style="text-align: center;">🧠 O'Level Subjects & Grades</p>
+      <div class="oleveltable"></div>
+    </div>
+     
+</div>
+<div class="button">
+<button class="standard-btn" onclick="analyse()">Analyze My Result</button>
+</div>
+</div>
+  </main>
+  <footer>
+
+  </footer>
+</body>
+</html>
